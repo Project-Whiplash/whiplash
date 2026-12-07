@@ -1,0 +1,9 @@
+{
+  "name": "whiplash-budget-guard",
+  "version": "0.2.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsx src/budgetGuard.ts"
+  }
+}

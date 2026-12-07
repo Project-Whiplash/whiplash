@@ -1,0 +1,6 @@
+{
+  "presets": {
+    "nvidia": { "minRamGb": 32, "minVramGb": 16, "upscaler": "streamline_dlss" },
+    "amd": { "minRamGb": 32, "minVramGb": 16, "upscaler": "fsr_frame_pacing" }
+  }
+}
